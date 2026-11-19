@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://ryven.my.id">Portfolio</a> ·
   <a href="https://github.com/Rextt1122?tab=repositories">Projects</a> ·
-  <a href="https://instagram.com/fabiyaan_">Instagram</a>
+  <a href="https://instagram.com/fabiiyaan_">Instagram</a>
 </p>
 
 ---
@@ -54,7 +54,7 @@ Outside of coursework, I'm usually deep in Linux setup tweaks, gaming rig tuning
 
 ## Connect With Me
 <p align="left">
-  <a href="https://instagram.com/fabiyaan_">
+  <a href="https://instagram.com/fabiiyaan_">
     <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white&style=for-the-badge" />
   </a>
   <a href="https://facebook.com/yan.226312">
@@ -66,7 +66,7 @@ Outside of coursework, I'm usually deep in Linux setup tweaks, gaming rig tuning
   <a href="https://discord.com/users/690153711005859870">
     <img src="https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white&style=for-the-badge" />
   </a>
-  <a href="https://rext.me">
+  <a href="https://ryven.my.id">
     <img src="https://img.shields.io/badge/Portfolio-6C5CE7?logo=firefox&logoColor=white&style=for-the-badge" />
   </a>
 </p>
