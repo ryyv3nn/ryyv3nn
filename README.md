@@ -6,7 +6,7 @@
 </div>
 
 <p align="center">
-  <a href="https://rext.me">Portfolio</a> ·
+  <a href="https://ryven.my.id">Portfolio</a> ·
   <a href="https://github.com/Rextt1122?tab=repositories">Projects</a> ·
   <a href="https://instagram.com/fabiyaan_">Instagram</a>
 </p>
