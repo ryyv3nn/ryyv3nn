@@ -1,10 +1,17 @@
 <svg width="48" height="48" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
 <rect width="256" height="256" rx="60" fill="#242938"/>
-<g transform="translate(32, 32) scale(3)">
-  <rect opacity="0.25" width="56" height="56" x="4" y="5" rx="6" ry="6" fill="#000000"/>
-  <rect fill="#1A6AE8" width="56" height="56" x="4" y="4" rx="6" ry="6"/>
-  <path fill="#FFFFFF" opacity="0.14" d="M 10,4 C 6.686,4 4,6.686 4,10 L 4,11.5 C 4,8.186 6.686,5.5 10,5.5 L 54,5.5 C 57.314,5.5 60,8.186 60,11.5 L 60,10 C 60,6.686 57.314,4 54,4 Z"/>
-  <path opacity="0.2" fill="#000000" d="M 12.2,11 C 10.98,11 10,11.98 10,13.2 V 25 H 20.12 L 23.54,34.64 30.25,14.91 35.34,26.54 40.57,13.1 48.14,35 H 54 V 13.2 C 54,11.98 53.02,11 51.8,11 Z M 40.23,30.5 35.66,42.26 30.95,31.49 23.66,52.92 15.88,31 H 10 V 52.8 C 10,54.02 10.98,55 12.2,55 H 51.8 C 53.02,55 54,54.02 54,52.8 V 41 H 43.86 Z"/>
-  <path fill="#4CE0FF" d="M 12.2,10 C 10.98,10 10,10.98 10,12.2 V 24 H 20.12 L 23.54,33.64 30.25,13.91 35.34,25.54 40.57,12.1 48.14,34 H 54 V 12.2 C 54,10.98 53.02,10 51.8,10 Z M 40.23,29.5 35.66,41.26 30.95,30.49 23.66,51.92 15.88,30 H 10 V 51.8 C 10,53.02 10.98,54 12.2,54 H 51.8 C 53.02,54 54,53.02 54,51.8 V 40 H 43.86 Z"/>
+<g>
+  <!-- Top face (bright blue) -->
+  <path d="M128 28L216 78L128 128L40 78L128 28Z" fill="#5CA8FF"/>
+  <!-- Left face (deep blue) -->
+  <path d="M40 78L128 128V228L40 178V78Z" fill="#1B64CC"/>
+  <!-- Right face (medium blue) -->
+  <path d="M216 78L128 128V228L216 178V78Z" fill="#2F80ED"/>
+  <!-- Crisp VirtualBox zigzag waveform across the top face -->
+  <path d="M72 78L94 90L110 62L126 96L146 66L162 84L184 78" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Subtle crisp inner border highlight on front-right face -->
+  <path d="M148 142L196 115V166L148 193V142Z" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Subtle crisp inner border highlight on front-left face -->
+  <path d="M108 142L60 115V166L108 193V142Z" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="6" stroke-linejoin="round"/>
 </g>
 </svg>
