@@ -27,27 +27,27 @@ Outside of coursework, I'm usually deep in Linux setup tweaks, gaming rig tuning
 
 ## Tech Skills
 <p align="left">
-  <a href="https://python.org" target="_blank"><img src="https://skillicons.dev/icons?i=python" /></a>
-  <a href="https://www.php.net" target="_blank"><img src="https://skillicons.dev/icons?i=php" /></a>
-  <a href="https://laravel.com" target="_blank"><img src="https://skillicons.dev/icons?i=laravel" /></a>
-  <a href="https://gcc.gnu.org/" target="_blank"><img src="https://skillicons.dev/icons?i=c" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank"><img src="https://skillicons.dev/icons?i=html" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank"><img src="https://skillicons.dev/icons?i=css" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://skillicons.dev/icons?i=js" /></a>
-  <a href="https://www.typescriptlang.org" target="_blank"><img src="https://skillicons.dev/icons?i=ts" /></a>
-  <a href="https://react.dev" target="_blank"><img src="https://skillicons.dev/icons?i=react" /></a>
-  <a href="https://nextjs.org" target="_blank"><img src="https://skillicons.dev/icons?i=nextjs" /></a>
-  <a href="https://tailwindcss.com" target="_blank"><img src="https://skillicons.dev/icons?i=tailwind" /></a>
-  <a href="https://flutter.dev" target="_blank"><img src="https://skillicons.dev/icons?i=flutter" /></a>
-  <a href="https://kernel.org" target="_blank"><img src="https://skillicons.dev/icons?i=linux" /></a>
-  <a href="https://git-scm.com" target="_blank"><img src="https://skillicons.dev/icons?i=git" /></a>
-  <a href="https://github.com" target="_blank"><img src="https://skillicons.dev/icons?i=github" /></a>
-  <a href="https://www.arduino.cc" target="_blank"><img src="https://skillicons.dev/icons?i=arduino" /></a>
-  <a href="https://code.visualstudio.com" target="_blank"><img src="https://skillicons.dev/icons?i=vscode" /></a>
-  <a href="https://www.debian.org" target="_blank"><img src="https://skillicons.dev/icons?i=debian" /></a>
-  <a href="https://ubuntu.com" target="_blank"><img src="https://skillicons.dev/icons?i=ubuntu" /></a>
-  <a href="https://www.virtualbox.org" target="_blank"><img src="icons/virtualbox.svg" /></a>
-  <a href="https://learn.microsoft.com/en-us/windows/wsl" target="_blank"><img src="icons/wsl.svg" /></a>
+  <a href="https://python.org" target="_blank"><img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python" /></a>
+  <a href="https://www.php.net" target="_blank"><img src="https://skillicons.dev/icons?i=php" width="48" height="48" alt="PHP" /></a>
+  <a href="https://laravel.com" target="_blank"><img src="https://skillicons.dev/icons?i=laravel" width="48" height="48" alt="Laravel" /></a>
+  <a href="https://gcc.gnu.org/" target="_blank"><img src="https://skillicons.dev/icons?i=c" width="48" height="48" alt="C" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank"><img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank"><img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" /></a>
+  <a href="https://www.typescriptlang.org" target="_blank"><img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" /></a>
+  <a href="https://react.dev" target="_blank"><img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" /></a>
+  <a href="https://nextjs.org" target="_blank"><img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" alt="Next.js" /></a>
+  <a href="https://tailwindcss.com" target="_blank"><img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind CSS" /></a>
+  <a href="https://flutter.dev" target="_blank"><img src="https://skillicons.dev/icons?i=flutter" width="48" height="48" alt="Flutter" /></a>
+  <a href="https://kernel.org" target="_blank"><img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux" /></a>
+  <a href="https://git-scm.com" target="_blank"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" /></a>
+  <a href="https://github.com" target="_blank"><img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" /></a>
+  <a href="https://www.arduino.cc" target="_blank"><img src="https://skillicons.dev/icons?i=arduino" width="48" height="48" alt="Arduino" /></a>
+  <a href="https://code.visualstudio.com" target="_blank"><img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code" /></a>
+  <a href="https://www.debian.org" target="_blank"><img src="https://skillicons.dev/icons?i=debian" width="48" height="48" alt="Debian" /></a>
+  <a href="https://ubuntu.com" target="_blank"><img src="https://skillicons.dev/icons?i=ubuntu" width="48" height="48" alt="Ubuntu" /></a>
+  <a href="https://www.virtualbox.org" target="_blank"><img src="icons/virtualbox.svg" width="48" height="48" alt="VirtualBox" /></a>
+  <a href="https://learn.microsoft.com/en-us/windows/wsl" target="_blank"><img src="icons/wsl.png" width="48" height="48" alt="WSL" /></a>
 </p>
 
 <br/>
