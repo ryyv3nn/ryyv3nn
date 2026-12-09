@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://ryven.my.id">Portfolio</a> ·
-  <a href="https://github.com/Rextt1122?tab=repositories">Projects</a> ·
+  <a href="https://github.com/ryyv3nn?tab=repositories">Projects</a> ·
   <a href="https://instagram.com/fabiiyaan_">Instagram</a>
 </p>
 
@@ -15,7 +15,7 @@
 
 ## About
 
-I'm a Teknik Komputer student at Politeknik Negeri Jember, going by **Rext** online. Most of what I build comes out of coursework that outgrew the assignment brief network infrastructure labs, web dashboards, and IoT systems that ended up doing real jobs.
+I'm a Teknik Komputer student at Politeknik Negeri Jember, going by **Ryven** online. Most of what I build comes out of coursework that outgrew the assignment brief network infrastructure labs, web dashboards, and IoT systems that ended up doing real jobs.
 
 My work spans network infrastructure, Laravel-based web dashboards, and embedded IoT with ESP32/Arduino like an automated monitoring system. I move between Python, PHP/Laravel, JS, C, and Flutter depending on what the problem calls for.
 
