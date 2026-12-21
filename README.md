@@ -5,10 +5,18 @@
   <img src="kaoruko.gif" width="66%" />
 </div>
 
+<br/>
+
 <p align="center">
-  <a href="https://ryven.my.id">Portfolio</a> ·
-  <a href="https://github.com/ryyv3nn?tab=repositories">Projects</a> ·
-  <a href="https://instagram.com/fabiiyaan_">Instagram</a>
+  <a href="https://ryven.my.id">
+    <img src="https://img.shields.io/badge/Portfolio-1f2328?style=flat-square&logo=firefox&logoColor=e2b368" alt="Portfolio" />
+  </a>&nbsp;
+  <a href="https://github.com/ryyv3nn?tab=repositories">
+    <img src="https://img.shields.io/badge/Projects-1f2328?style=flat-square&logo=github&logoColor=ffffff" alt="Projects" />
+  </a>&nbsp;
+  <a href="https://instagram.com/fabiiyaan_">
+    <img src="https://img.shields.io/badge/Instagram-1f2328?style=flat-square&logo=instagram&logoColor=f06292" alt="Instagram" />
+  </a>
 </p>
 
 ---
