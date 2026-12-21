@@ -1,37 +1,26 @@
  <h1 align="center">Fabian Hendriyansah</h1>
     <p align="center"><b>Computer Engineering Student · Web, IoT &amp; Game Developer · UI/UX
     Enthusiast</b></p>
-
     <div align="center">
       <img src="kaoruko.gif" width="66%" />
     </div>
-
     <p align="center">
       <a href="https://ryven.my.id">Portfolio</a> ·
       <a href="https://github.com/ryyv3nn?tab=repositories">Projects</a> ·
       <a href="https://instagram.com/fabiiyaan_">Instagram</a>
     </p>
-
     ---
-
     ## About
-
     Teknik Komputer student at Politeknik Negeri Jember, going by **Ryven** online.
-
     I build web dashboards, embedded IoT systems (ESP32/Arduino), network setups, and 2D games — working with
     Python, PHP/Laravel, JavaScript, C, Flutter, and Godot. Outside coursework, I spend time on UI/UX design
     and PC hardware tuning.
-
     ---
-
     ## Latest Project
-
     - **[Last Signal](https://github.com/ryyv3nn/Last-Signal)** — 2D pixel-art survival horror game built in
     Godot 4.8 featuring a 3-wave quarantine story, Safe Zone NPC, dynamic storm &amp; flashlight lighting, and
     helicopter extraction.
-
     ---
-
     ## Tech Skills
     <p align="left">
       <a href="https://python.org" target="_blank"><img src="https://skillicons.dev/icons?i=python" width="48"
@@ -71,9 +60,7 @@
       <a href="https://www.virtualbox.org" target="_blank"><img src="icons/virtualbox.svg" width="48"
       height="48" alt="VirtualBox" /></a>
     </p>
-
     <br/>
-
     ## Connect With Me
     <p align="left">
       <a href="https://instagram.com/fabiiyaan_">
