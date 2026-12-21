@@ -17,7 +17,7 @@
 
 Teknik Komputer student at Politeknik Negeri Jember, going by **Ryven** online.
 
-I build web dashboards, embedded IoT systems (ESP32/Arduino), network setups, and 2D games — working with Python, PHP/Laravel, JavaScript, C, Flutter, and Godot. Outside coursework, I spend time on UI/UX design and PC hardware tuning.
+I build web dashboards, embedded IoT systems (ESP32/Arduino), network setups, and 2D games working with Python, PHP/Laravel, JavaScript, C, Flutter, and Godot. Outside coursework, I spend time on UI/UX design and PC hardware tuning.
 
 ---
 
