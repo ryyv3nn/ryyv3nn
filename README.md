@@ -9,13 +9,13 @@
 
 <p align="center">
   <a href="https://ryven.my.id">
-    <img src="https://img.shields.io/badge/Portfolio-1f2328?style=flat-square&logo=firefox&logoColor=e2b368" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-6C5CE7?logo=firefox&logoColor=white&style=for-the-badge" alt="Portfolio" />
   </a>&nbsp;
   <a href="https://github.com/ryyv3nn?tab=repositories">
-    <img src="https://img.shields.io/badge/Projects-1f2328?style=flat-square&logo=github&logoColor=ffffff" alt="Projects" />
+    <img src="https://img.shields.io/badge/Projects-24292e?logo=github&logoColor=white&style=for-the-badge" alt="Projects" />
   </a>&nbsp;
   <a href="https://instagram.com/fabiiyaan_">
-    <img src="https://img.shields.io/badge/Instagram-1f2328?style=flat-square&logo=instagram&logoColor=f06292" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white&style=for-the-badge" alt="Instagram" />
   </a>
 </p>
 
