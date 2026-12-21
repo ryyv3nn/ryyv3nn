@@ -46,7 +46,6 @@ I build web dashboards, embedded IoT systems (ESP32/Arduino), network setups, an
   <a href="https://github.com" target="_blank"><img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" /></a>
   <a href="https://www.arduino.cc" target="_blank"><img src="https://skillicons.dev/icons?i=arduino" width="48" height="48" alt="Arduino" /></a>
   <a href="https://code.visualstudio.com" target="_blank"><img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code" /></a>
-  <a href="https://www.virtualbox.org" target="_blank"><img src="icons/virtualbox.svg" width="48" height="48" alt="VirtualBox" /></a>
 </p>
 
 <br/>
