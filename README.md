@@ -31,7 +31,7 @@ I build web dashboards, embedded IoT systems (ESP32/Arduino), network setups, an
 
 ## Latest Project
 
-- **[Last Signal](https://github.com/ryyv3nn/Last-Signal)** — 2D pixel-art survival horror game built in Godot 4.8 featuring a 3-wave quarantine story, Safe Zone NPC, dynamic storm &amp; flashlight lighting, and helicopter extraction.
+- **[Last Signal](https://github.com/ryyv3nn/Last-Signal)** 2D pixel-art survival horror game built in Godot 4.8 featuring a 3-wave quarantine story, Safe Zone NPC, dynamic storm &amp; flashlight lighting, and helicopter extraction.
 
 ---
 
