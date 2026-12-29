@@ -1,5 +1,5 @@
 <h1 align="center">Fabian Hendriyansah</h1>
-<p align="center"><b>Computer Engineering Student · Web, IoT &amp; Game Developer · UI/UX Enthusiast</b></p>
+<p align="center"><b>Computer Engineering Student · Web, IoT &amp; Game Developer · UI/UX</b></p>
 
 <div align="center">
   <img src="kaoruko.gif" width="66%" />
